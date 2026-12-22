@@ -7,3 +7,11 @@ result-*
 
 # Ignore NixOS interactive test driver history
 **/.nixos-test-history
+
+# Advent of Code: session cookie, puzzle text and personal inputs
+.session
+/data/
+
+# Python
+__pycache__/
+.pytest_cache/
