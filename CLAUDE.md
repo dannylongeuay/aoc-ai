@@ -39,3 +39,8 @@ This repo is a learning exercise. The user designs every solution; Claude types 
 - `python aoc.py run 2026 1`: run all versions on the real input, with timings
 - `pytest tests/y2026/test_day01.py`: check the example
 - Outside the direnv shell, prefix commands with `nix develop -c`.
+
+## Git
+
+- Commit directly to `main`; no feature branches. The user is the only contributor.
+- Commit and push only when the user asks.
