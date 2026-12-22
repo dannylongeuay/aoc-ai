@@ -29,6 +29,10 @@ This repo is a learning exercise. The user designs every solution; Claude types 
   current version in place.
 - `tests/y<year>/test_day<NN>.py` holds the example input and expected answers.
   Every version runs against them.
+- Right after running `new`, fill in `EXAMPLE` and `PART1` in the test file from the
+  puzzle text, without being asked. After `fetch --refresh` unlocks part 2, do the
+  same for `PART2`. Copy only values the puzzle states; if one isn't stated, leave
+  it as `None` and say so.
 - `data/` (puzzle text, inputs) and `.session` are gitignored. Never commit them,
   and never read or print `.session`.
 
